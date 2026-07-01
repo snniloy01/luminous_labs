@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Top-level menu -->
+    <menuitem id="menu_leave_root"
+              name="Leave Management"
+              sequence="30"/>
+
+    <!-- My Requests -->
+    <menuitem id="menu_leave_my"
+              name="My Requests"
+              parent="menu_leave_root"
+              action="action_leave_request_my"
+              sequence="10"/>
+
+    <!-- All Requests (managers only) -->
+    <menuitem id="menu_leave_all"
+              name="All Requests"
+              parent="menu_leave_root"
+              action="action_leave_request_all"
+              groups="test_c_m.group_leave_manager"
+              sequence="20"/>
+
+    <!-- Dashboard -->
+    <menuitem id="menu_leave_dashboard"
+              name="Dashboard"
+              parent="menu_leave_root"
+              action="action_leave_request_dashboard"
+              groups="test_c_m.group_leave_manager"
+              sequence="30"/>
+
+</odoo>
